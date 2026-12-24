@@ -1,9 +1,0 @@
-[
-  {"company":"Example Orchard","title":"Junior Software Engineer","location":"Montréal","coords":[45.52,-73.56],"description":"Python and SQL","min_hours":16,"pay":"CAD 30/h","url":"https://example.org/jobs/1"},
-  {"company":"Example Books","title":"Développeur web","location":"Laval","coords":[45.58,-73.75],"description":"React and JavaScript","min_hours":12,"url":"https://example.org/jobs/2"},
-  {"company":"Example Studio","title":"App Developer","location":"Canada","remote":true,"description":"React, Java","url":"https://example.org/jobs/3"},
-  {"company":"Example Labs","title":"Software Engineer","location":"Montréal","min_hours":35,"description":"Python","url":"https://example.org/jobs/4"},
-  {"company":"Example Science","title":"Developer","location":"Ottawa","coords":[45.42,-75.69],"url":"https://example.org/jobs/5"},
-  {"company":"Example Orchard","title":"Junior Software Engineer","url":"https://example.org/jobs/1?utm_source=weekly"},
-  {"company":"Example Energy","title":"Developer","url":"https://example.org/jobs/7"}
-]
